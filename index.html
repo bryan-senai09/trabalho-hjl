@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>Formulario </h1>
+    <p>Inclusivo • Diverso • Moderno</p>
+
+  </header>
+
+  <div class="container">
+
+    <img src="pepa.png" class="peppa">
+
+    <form id="formAluno">
+      <h2>Cadastro</h2>
+
+      <label>Nome:</label>
+      <input type="text" id="nome" required>
+
+      <label>Turma:</label>
+      <select id="turma">
+        <option value="">Selecione</option>
+        <option value="A">Turma A</option>
+        <option value="B">Turma B</option>
+        <option value="C">Turma C</option>
+      </select>
+
+      <label>Foto:</label>
+      <input type="file" id="foto">
+
+      <img id="preview" width="120">
+
+      <button type="submit"> Enviar</button>
+    </form>
+
+  </div>
+
+  <canvas id="grafico"></canvas>
+
+  <script src="firebaseConfig.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
